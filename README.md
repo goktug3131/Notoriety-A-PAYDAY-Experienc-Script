@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Oyun içinden aldığın yatay bir ekran görüntüsünü veya kapak görselini buraya ekle -->
-<img width="619" height="345" alt="image" src="https://github.com/user-attachments/assets/95084fa8-a893-4509-b64c-0285f2968d08" />" alt="Notoriety Script Banner" width="100%" />
+<img width="619" height="345" alt="image" src="https://github.com/user-attachments/assets/95084fa8-a893-4509-b64c-0285f2968d08" />" 
 
 <h1>Notoriety — Auto Kill All</h1>
 
