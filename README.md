@@ -33,7 +33,7 @@
 Run the script once to turn it **ON**, execute it again to turn it **OFF**.
 
 ```lua
-loadstring(game:HttpGet("[https://raw.githubusercontent.com/goktug3131/Notoriety-A-PAYDAY-Experienc-Script/main/v1.4.lua]"))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/goktug3131/Notoriety-A-PAYDAY-Experienc-Script/main/v1.4.lua'))()
 ```
 
 > **Requirement:** You need to have any `Tool` (weapon/item) equipped in your hand for the damage loop to trigger.
