@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- Oyun içinden aldığın yatay bir ekran görüntüsünü veya kapak görselini buraya ekle -->
-<img src="./assets/banner.png" alt="Notoriety Script Banner" width="100%" />
+<img src="<img width="619" height="345" alt="image" src="https://github.com/user-attachments/assets/95084fa8-a893-4509-b64c-0285f2968d08" />
+" alt="Notoriety Script Banner" width="100%" />
 
 <h1>Notoriety — Auto Kill All</h1>
 
@@ -23,7 +24,8 @@
 
 <!-- Oyun içi çalışırken çektiğin kısa bir GIF veya SS linkini buraya bırak -->
 <div align="center">
-  <img src="./assets/preview.gif" alt="In-game preview" width="85%" />
+  <img src="<img width="616" height="325" alt="image" src="https://github.com/user-attachments/assets/da636fa5-162d-4fb8-b435-01e2430ea423" />
+" alt="In-game preview" width="85%" />
 </div>
 
 ---
