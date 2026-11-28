@@ -23,7 +23,7 @@
 
 <!-- Oyun içi çalışırken çektiğin kısa bir GIF veya SS linkini buraya bırak -->
 <div align="center">
-  <img src="<img width="616" height="325" alt="image" src="https://github.com/user-attachments/assets/f9960081-943c-44d6-956e-ffbf7f941180" />
+  <img src="https://tr.rbxcdn.com/180DAY-0bce31521f088f6a9f20c9aba80a4b1b/768/432/Image/Webp/noFilter" alt="In-game preview" width="85%" />
 </div>
 
 ---
