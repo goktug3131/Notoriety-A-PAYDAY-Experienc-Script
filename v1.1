@@ -1,0 +1,44 @@
+-- Çalışması için elinde herhangi bir Tool tutman gerekir
+getgenv().kill_all = not getgenv().kill_all
+
+if not getgenv().kill_all then
+    return
+end
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+
+local localPlayer = Players.LocalPlayer
+local damageRemote = ReplicatedStorage:WaitForChild("RS_Package")
+    :WaitForChild("Assets")
+    :WaitForChild("Remotes")
+    :WaitForChild("Damage")
+
+while getgenv().kill_all do
+    local character = localPlayer.Character
+    local tool = character and character:FindFirstChildWhichIsA("Tool")
+    local policeFolder = Workspace:FindFirstChild("Police")
+
+    if tool and policeFolder then
+        for _, guard in policeFolder:GetChildren() do
+            local humanoid = guard:FindFirstChildWhichIsA("Humanoid")
+            local head = guard:FindFirstChild("Head")
+
+            if humanoid and head and humanoid.Health > 0 then
+                damageRemote:FireServer(
+                    "Damage",
+                    tool,
+                    humanoid,
+                    humanoid.Health,
+                    head,
+                    tool.Name,
+                    head.Position,
+                    {}
+                )
+            end
+        end
+    end
+
+    task.wait(0.15)
+end
